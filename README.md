@@ -21,7 +21,7 @@ Made by **Bro?** (Discord: `broquestionmark`)
 ## Requirements
 
 **Phone**
-- Android phone, **1080x2340** recommended. Other sizes are scaled automatically, but this is best effort and untested.
+- Android phone, **1080x2340** recommended. Other sizes are scaled automatically: 720x1612 has worked (tester report), others are untested.
 - **3-button navigation** (tested). Gesture navigation is untested.
 - Game language set to English
 - Minimum Android version: check the AutoJs6 release page
@@ -90,6 +90,7 @@ Settings are at the top of the script, above the "do not edit" line. Other test 
 |---|---|---|
 | Samsung S24+ | 1080x2340 | Works (v0.9, no Legends Pass) |
 | Samsung S22 | 1080x2340 | Testing Legends Pass |
+| Infinix Smart 8 | 720x1612 | Works (v0.9, tester report) |
 
 Other resolutions are untested.
 
