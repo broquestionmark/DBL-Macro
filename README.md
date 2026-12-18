@@ -38,6 +38,20 @@ Made by **Bro?** (Discord: `broquestionmark`)
 - File access (for the log file)
 - Battery set to **Unrestricted**
 
+  ## Installing AutoJs6
+
+AutoJs6 is not on the Play Store, so you install the APK by hand. On some phones (for example Samsung), Android blocks this, and you have to switch two protections off for a few minutes. Switch them back on right after.
+
+1. Download the `arm64-v8a` APK from the [v6.8.1 release page](https://github.com/SuperMonster003/AutoJs6/releases/tag/v6.8.1). Only use this page, not other sites, because protection is off while you install.
+2. If you have **Auto Blocker** (Samsung), turn it off temporarily. It can block downloads and installs from outside the Play Store.
+3. Open the file from your **My Files** app (or Downloads), not straight from the browser. The browser may not be allowed to launch it.
+4. If **Play Protect** blocks the install: open the Google Play Store, tap your profile picture, then **Play Protect**, then settings, and turn off app scanning temporarily. Install the app, then turn it back on.
+5. **Turn Auto Blocker and Play Protect back on** after installing.
+6. Open AutoJs6 and grant the permissions listed under *Permissions for AutoJs6* above.
+7. Install the **ML Kit OCR (Chinese)** plugin from inside the app.
+
+Menu names vary between phone brands and Android versions.
+
 ## Before you start
 
 **In the game**
