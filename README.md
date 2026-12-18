@@ -42,7 +42,7 @@ Made by **Bro?** (Discord: `broquestionmark`)
 
 AutoJs6 is not on the Play Store, so you install the APK by hand. On some phones (for example Samsung), Android blocks this, and you have to switch two protections off for a few minutes. Switch them back on right after.
 
-1. Download the `arm64-v8a` APK from the [v6.8.1 release page](https://github.com/SuperMonster003/AutoJs6/releases/tag/v6.8.1). Only use this page, not other sites, because protection is off while you install.
+1. Download the `arm64-v8a` APK from the [v6.8.1 release page](https://github.com/SuperMonster003/AutoJs6/releases/tag/v6.8.1). Only use this page, not other sites.
 2. If you have **Auto Blocker** (Samsung), turn it off temporarily. It can block downloads and installs from outside the Play Store.
 3. Open the file from your **My Files** app (or Downloads), not straight from the browser. The browser may not be allowed to launch it.
 4. If **Play Protect** blocks the install: open the Google Play Store, tap your profile picture, then **Play Protect**, then settings, and turn off app scanning temporarily. Install the app, then turn it back on.
