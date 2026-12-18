@@ -38,7 +38,7 @@ Made by **Bro?** (Discord: `broquestionmark`)
 - File access (for the log file)
 - Battery set to **Unrestricted**
 
-- ## Installing AutoJs6
+ ## Installing AutoJs6
 
 AutoJs6 is not on the Play Store, so you install the APK by hand. On some phones (for example Samsung), Android blocks this, and you have to switch two protections off for a few minutes. Switch them back on right after.
 
